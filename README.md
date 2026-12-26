@@ -1,5 +1,4 @@
 README.
-:::writing{variant="document" id="62184"}
 # Django REST Framework Blog API
 
 A RESTful Blog API built using Python, Django REST Framework, and MySQL/SQLite (depending on the configured database).
