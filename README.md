@@ -1,4 +1,5 @@
 README.
+Render deploy link :https://blog-rest-ho44.onrender.com/api/post
 # Django REST Framework Blog API
 
 A RESTful Blog API built using Python, Django REST Framework, and MySQL/SQLite (depending on the configured database).
